@@ -23,7 +23,8 @@ RUN set -euo pipefail; \
         libgl1-mesa-dri libglx-mesa0 libegl-mesa0 \
         locales xdotool xclip imagemagick \
         x11vnc websockify \
-        proxychains-ng && \
+        proxychains-ng \
+        python3-pip && \
       rm -rf /var/lib/apt/lists/* && \
       mkdir -p /opt/novnc; \
     } >"$log_file" 2>&1; then \
